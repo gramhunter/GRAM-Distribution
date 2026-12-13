@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:00:00Z",
+  "generated_at": "2026-12-13T06:00:00Z",
   "decimals": 9,
   "supply": "",
   "buckets": [
@@ -8,14 +8,14 @@
       "emoji": "🦀",
       "label": "Crab",
       "range_label": "[100 - 1K]",
-      "count": 19636,
-      "sum": "7395610560000000",
+      "count": 19637,
+      "sum": "7395742310000000",
       "delta_count": {
-        "1h": 0,
-        "24h": 46,
+        "1h": 1,
+        "24h": 48,
         "7d": 180,
-        "30d": 237,
-        "90d": 181
+        "30d": 238,
+        "90d": 182
       }
     },
     {
@@ -23,14 +23,14 @@
       "emoji": "🐙",
       "label": "Octopus",
       "range_label": "[1K - 10K]",
-      "count": 12945,
-      "sum": "44173421640000000",
+      "count": 12944,
+      "sum": "44168966110000000",
       "delta_count": {
-        "1h": 0,
-        "24h": 0,
+        "1h": -1,
+        "24h": -1,
         "7d": 51,
-        "30d": 141,
-        "90d": 147
+        "30d": 140,
+        "90d": 146
       }
     },
     {
@@ -39,13 +39,13 @@
       "label": "Fish",
       "range_label": "[10K - 100K]",
       "count": 5186,
-      "sum": "161423699030000000",
+      "sum": "161423640860000000",
       "delta_count": {
-        "1h": 1,
+        "1h": 0,
         "24h": 4,
         "7d": 5,
         "30d": 8,
-        "90d": 42
+        "90d": 41
       }
     },
     {
@@ -56,11 +56,11 @@
       "count": 1379,
       "sum": "489512417710000000",
       "delta_count": {
-        "1h": -1,
+        "1h": 0,
         "24h": -2,
         "7d": -12,
         "30d": -25,
-        "90d": 18
+        "90d": 19
       }
     },
     {
@@ -69,7 +69,7 @@
       "label": "Shark",
       "range_label": "[1M - 10M]",
       "count": 332,
-      "sum": "1041002557360000000",
+      "sum": "1041000256410000000",
       "delta_count": {
         "1h": 0,
         "24h": 0,
@@ -84,7 +84,7 @@
       "label": "Whale",
       "range_label": "[10M - 100M]",
       "count": 33,
-      "sum": "683859004190000000",
+      "sum": "683865020870000000",
       "delta_count": {
         "1h": 0,
         "24h": 0,
@@ -143,8 +143,8 @@
     {
       "rank": 6,
       "address": "0:779DCC815138D9500E449C5291E7F12738C23D575B5310000F6A253BD607384E",
-      "balance": "31299737660000000",
-      "balance_change_24h": "-325340650000000"
+      "balance": "31305754340000000",
+      "balance_change_24h": "-316185540000000"
     },
     {
       "rank": 7,
@@ -815,8 +815,8 @@
     {
       "rank": 118,
       "address": "0:A9BC094E3B3A9C23F354C7007476AC3FCDDD12AF6AED4B4168337E47692C5323",
-      "balance": "3769010100000000",
-      "balance_change_24h": "-30167520000000"
+      "balance": "3766709150000000",
+      "balance_change_24h": "-32468470000000"
     },
     {
       "rank": 119,
@@ -1194,7 +1194,7 @@
       "rank": 181,
       "address": "0:7E40434C627F3CF957F7B35921010C0DCB9409B1B61F242775AE23BAE22C5380",
       "balance": "2929751860000000",
-      "balance_change_24h": "-848010000000"
+      "balance_change_24h": "-424000000000"
     },
     {
       "rank": 182,
@@ -1410,7 +1410,7 @@
       "rank": 217,
       "address": "0:3D22992721FCD4BFE4D4F817DF87EBB27865445772A5644B86B47043017612F7",
       "balance": "2513717820000000",
-      "balance_change_24h": "-297960000000"
+      "balance_change_24h": "-148980000000"
     },
     {
       "rank": 218,
@@ -11358,7 +11358,7 @@
       "rank": 1875,
       "address": "0:01E1964DA2C7126226A6D5B47ADF62C2059807746A04289512DB39C059FD02DD",
       "balance": "89646100000000",
-      "balance_change_24h": "-802180000000"
+      "balance_change_24h": "0"
     },
     {
       "rank": 1876,
@@ -12610,21 +12610,21 @@
     },
     {
       "rank": 2084,
-      "address": "0:0D9980A97C732DA241710AE0886EF141492876EFB96F8AE1F2F05F5A0795F195",
-      "balance": "74270490000000",
-      "balance_change_24h": "-126050000000"
-    },
-    {
-      "rank": 2085,
       "address": "0:E4BD82D58C7E7ED113E23074E1638FE4DF99A3CACBCD0D0AE1371FDB9FBC193F",
       "balance": "74260970000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 2086,
+      "rank": 2085,
       "address": "0:AD3CED0FA81A897EF74E0EE8FC5741DCB87AC87D7DB1C1B72E0C10739479F16E",
       "balance": "74161290000000",
       "balance_change_24h": "0"
+    },
+    {
+      "rank": 2086,
+      "address": "0:0D9980A97C732DA241710AE0886EF141492876EFB96F8AE1F2F05F5A0795F195",
+      "balance": "74144430000000",
+      "balance_change_24h": "-252110000000"
     },
     {
       "rank": 2087,
@@ -16824,7 +16824,7 @@
       "rank": 2786,
       "address": "0:18E17C97B8652F51FD56F8C7850638A983486636778B6D71C58A2BE8B039A099",
       "balance": "46944410000000",
-      "balance_change_24h": "-355250000000"
+      "balance_change_24h": "0"
     },
     {
       "rank": 2787,
@@ -29112,7 +29112,7 @@
       "rank": 4834,
       "address": "0:E2646607A62A37AA1562DFE32C26E5F60C2B1BE4AEA5CCA0175A6C41DAB72B32",
       "balance": "18873660000000",
-      "balance_change_24h": "9133290000000"
+      "balance_change_24h": "9328110000000"
     },
     {
       "rank": 4835,
@@ -37528,141 +37528,141 @@
     },
     {
       "rank": 6237,
+      "address": "0:F0E5E2EBC4B9E4166C3641F49AC8972343890FD8A756E3649CDE04A208A85ACB",
+      "balance": "11779100000000",
+      "balance_change_24h": "937720000000"
+    },
+    {
+      "rank": 6238,
       "address": "0:2918E470D3DD1A7DF544B51AB7E3CCDB23243F5CECF76397F6BE45EF6B3F8112",
       "balance": "11778600000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6238,
+      "rank": 6239,
       "address": "0:1A5D4EC2C2069B086B50AE99D17D93D7477DF4DF744118B3DC75EA79F1AB2FC2",
       "balance": "11777620000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6239,
+      "rank": 6240,
       "address": "0:C6402C8DA51B238DFAD5EFD1062B4153D4A7688D665F4861CFDB4A5B7C94ED48",
       "balance": "11776740000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6240,
+      "rank": 6241,
       "address": "0:35AB6408F10FC13714416D595D234EAD8C0C041A97FEA47F49A19FF58F97FE80",
       "balance": "11776440000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6241,
+      "rank": 6242,
       "address": "0:8B65518DAD3D299FF8BD4BEEA5812AC60F33D9743117E1DC7D2F220726336046",
       "balance": "11774650000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6242,
+      "rank": 6243,
       "address": "0:28FECBBDD9361DDD411401A09BA3A6BD85DDA490DFC22CED9B4445C67B729429",
       "balance": "11769970000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6243,
+      "rank": 6244,
       "address": "0:BDA27B9E3425542B7D28D21BEB25197E9D7162708BA4CC19128F5D0385BE66A3",
       "balance": "11768770000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6244,
+      "rank": 6245,
       "address": "0:C150C3C9377CF7B6C031CCAF449FF29045DE6D65617E82A6DDA8C9031BCC102F",
       "balance": "11761240000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6245,
+      "rank": 6246,
       "address": "0:E63510EFECDFBBD3BC90A17CDDF99D0D99BCB72FB75FD5F0739B27B2950D35C7",
       "balance": "11750500000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6246,
+      "rank": 6247,
       "address": "0:41B4528BA109E783F673FACE88D2179A62EC4761A90BBB5EF903AF5E6F86E8D8",
       "balance": "11748600000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6247,
+      "rank": 6248,
       "address": "0:2A68D8794816470BFAF1ABEE0717837D9A182DDFF272A7EB2624C1A01EC1148D",
       "balance": "11745350000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6248,
+      "rank": 6249,
       "address": "0:8368ADBE5975ADD0CEA6F75AF36B986769FCC5AECD2AB8A56F4087B383C58115",
       "balance": "11744470000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6249,
+      "rank": 6250,
       "address": "0:71DFAE11A0DF0B950EDF0914B75AB7658C51B0B006FE8663AD1D47BF63C5DD3C",
       "balance": "11742450000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6250,
+      "rank": 6251,
       "address": "0:27F72AFD7BD8666EE51C027602CF0A0246AE71E1F8B327220D3FF150948CD463",
       "balance": "11740440000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6251,
+      "rank": 6252,
       "address": "0:E78F13E581D3770F8B59CB38B132C83FE2D79E9E2DFF5E0DF285D0AEE30B6EEC",
       "balance": "11736990000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6252,
+      "rank": 6253,
       "address": "0:284C2FE1F46A74C703F5C3AF33DAEBB3FF0340498B98C84E6394788AA534119C",
       "balance": "11722650000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6253,
+      "rank": 6254,
       "address": "0:9FD814A0B80E9E1A8719C1C8C4389F01D87B73764704E527D6F7C2019266908A",
       "balance": "11721250000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6254,
+      "rank": 6255,
       "address": "0:BE811C632A6150846AEA99971F0961B9B15B7D2B8D48DD8C7740698EAFE0F5EF",
       "balance": "11721040000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6255,
+      "rank": 6256,
       "address": "0:B517D04735CCD931E9A03534DCBACA72B79FBE63AE66AFA74443C7CCA747C432",
       "balance": "11719800000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6256,
+      "rank": 6257,
       "address": "0:522291120BFB616A530A27E6101AE8630D5D3B863F6AB68A1837E43ABBEFAA8F",
       "balance": "11716000000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6257,
+      "rank": 6258,
       "address": "0:FA64394836B399CEACF7BADE44BC53F108070C171D6CEF03E888601AA69CE4F3",
       "balance": "11715790000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 6258,
+      "rank": 6259,
       "address": "0:55499506DD2CADEC124BEAD487CA6F69F99A511B61F2233568F48EC43DAB1F96",
       "balance": "11711390000000",
       "balance_change_24h": "0"
-    },
-    {
-      "rank": 6259,
-      "address": "0:F0E5E2EBC4B9E4166C3641F49AC8972343890FD8A756E3649CDE04A208A85ACB",
-      "balance": "11711210000000",
-      "balance_change_24h": "869830000000"
     },
     {
       "rank": 6260,
@@ -52698,7 +52698,7 @@
       "rank": 8765,
       "address": "0:43058FF73D6C3F4DB972BE77E7F27C0BEDDD4A3DFE16DD3F6E8FA26F62DD7565",
       "balance": "6256720000000",
-      "balance_change_24h": "-183360000000"
+      "balance_change_24h": "-148980000000"
     },
     {
       "rank": 8766,
@@ -53236,255 +53236,255 @@
     },
     {
       "rank": 8855,
-      "address": "0:61E7106407E4BC15B25CF513A35F07334DA3EAD054F5AE7166572F451E8FE225",
-      "balance": "6086980000000",
-      "balance_change_24h": "0"
-    },
-    {
-      "rank": 8856,
       "address": "0:E450BE6E1A9F0863947164771C4264399CDC9EC3FAC9F3AC3CF149BC8215A076",
       "balance": "6086530000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8857,
+      "rank": 8856,
       "address": "0:8D6AE2AD2A8283F0C9DDC02A624D89AF8630A6C40C43350A9B169C12026FCC66",
       "balance": "6084770000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8858,
+      "rank": 8857,
       "address": "0:827CDB7E22BBF88D74023D0F511E9BA8755EC103852DC2355635ABB7D911C082",
       "balance": "6084750000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8859,
+      "rank": 8858,
       "address": "0:0AD6CF1AF42CF538BEA3EBE6D8B5FA0DAF4E5927CE8A346A926B0AF61A599300",
       "balance": "6082660000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8860,
+      "rank": 8859,
       "address": "0:A5B0DE0D3786EC121DAF3D262F77EF5BAAFF5DBD65A477FE18E1368991B744BE",
       "balance": "6080230000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8861,
+      "rank": 8860,
       "address": "0:588BC8DFB39B5E4C547B1E24DDAED93A2D1D7999041D80011FB65CBCB667F70F",
       "balance": "6079570000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8862,
+      "rank": 8861,
       "address": "0:A2CA5E445660148ABD98284E1EE7460F827CBF42818B01F2DA0C7327D3F1EBC8",
       "balance": "6079360000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8863,
+      "rank": 8862,
       "address": "0:61D811146E064E863A05136BE0D2E956E8A7304F76624C982A06CBAF674D8BAD",
       "balance": "6077950000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8864,
+      "rank": 8863,
       "address": "0:9522036713D127B5A1EC0400EC1B93DCCCCC6B4CC7AFEA39416E25AAF5799C79",
       "balance": "6076220000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8865,
+      "rank": 8864,
       "address": "0:2BCE8C945DABD99923A83AF509327A52828286A7D712D9015E5540B0BB4F133A",
       "balance": "6075620000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8866,
+      "rank": 8865,
       "address": "0:9A7D549CC304B2033165902FA58F91AC00E10E49D846C1DB1A2940B53B01286B",
       "balance": "6075000000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8867,
+      "rank": 8866,
       "address": "0:A9C07D7C1C05FF5494F486299C59C5C7D3AB27E4FEF471AEA679904782BE3BF2",
       "balance": "6071960000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8868,
+      "rank": 8867,
       "address": "0:2511CA1C37F12F6BCDF84445F9D5D0236C40BCFD451A39B0674403ECFD54A7F6",
       "balance": "6066390000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8869,
+      "rank": 8868,
       "address": "0:5A4161921DD72C2AB1A80A641960CA149D5683B8186995E4C0FE76EAB33A592C",
       "balance": "6065970000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8870,
+      "rank": 8869,
       "address": "0:EF0B1EDF8F04DAB47AF91303F2AC14C7EC2E3A4B2063A0756F47E54C543A67D8",
       "balance": "6065870000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8871,
+      "rank": 8870,
       "address": "0:393E78446C62BCC53EF346B2D2D9F32023DB85916456A1B61AB6D45E54AADB99",
       "balance": "6065620000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8872,
+      "rank": 8871,
       "address": "0:F029E93B9B84BB5789DDA18FF3303B6CFC122A904D7F73DBD94AD56B5E38DE7E",
       "balance": "6065090000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8873,
+      "rank": 8872,
       "address": "0:D5552F27C6968388AECC2455C35A33F4E4E18A8CF73013EDD911747CA78E4A1D",
       "balance": "6065000000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8874,
+      "rank": 8873,
       "address": "0:AF7627235839ABFDB36883A942C46D279C3710E4A66B615773C8290800290B66",
       "balance": "6064520000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8875,
+      "rank": 8874,
       "address": "0:BD8543DFBDBB8430256D4714A4F0EE77F3D71254FC09CE4F01A90A52C4C7661C",
       "balance": "6063460000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8876,
+      "rank": 8875,
       "address": "0:93EF307AED4C52699A9B383D81FF8DD7BCC8DCE753C22D709A80578F7168201E",
       "balance": "6063000000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8877,
+      "rank": 8876,
       "address": "0:462130C643BAD470630DBF81BC6DE195B216A73296CD0812BB86F9C674F3332C",
       "balance": "6060670000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8878,
+      "rank": 8877,
       "address": "0:99E3EBD7DA3D4DAC7CE9A64485A4CDADCF9A1C140C6D093B081B575E0BAB4114",
       "balance": "6059600000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8879,
+      "rank": 8878,
       "address": "0:82AF957D39ACCF918291EF3EC49D7B06D8F651EFD979F4A53E043A5D6E96B273",
       "balance": "6055380000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8880,
+      "rank": 8879,
       "address": "0:AD68AAC6EDC407201F97F696CA4CE5B911F13763B54845CFCC43AFF6E08FEA6B",
       "balance": "6052390000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8881,
+      "rank": 8880,
       "address": "0:5E2DCFC5B1799B12BA39927F199FCF2396EC37412152FF85D1BF72CFEA6B48B0",
       "balance": "6050350000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8882,
+      "rank": 8881,
       "address": "0:E378A3821E9A0AF8A9C3A013DFEB20FA1BCF7D072A1F9AB0547667ADC256F78C",
       "balance": "6050000000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8883,
+      "rank": 8882,
       "address": "0:0D5A8B31B8823DF7E74CF8554CB0C3991FB8E55162F24B91725984D4D80E4FD4",
       "balance": "6049400000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8884,
+      "rank": 8883,
       "address": "0:5035F8F0F0580820BC17BB3A4F2981F1CAE2125344F914D731284AB1100D0AF5",
       "balance": "6047680000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8885,
+      "rank": 8884,
       "address": "0:22181EF81020FD8864772772D5C0A3B500383BF32CCAC56508B33259C9026D6B",
       "balance": "6045360000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8886,
+      "rank": 8885,
       "address": "0:1CBA62AF94531DFD9FA2A0B0D5FEBE09FAB5D81776A9F6AD267EE5C1F1FF9C26",
       "balance": "6044510000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8887,
+      "rank": 8886,
       "address": "0:8D6D09053926ED05217C73FD216841F680059255DAC46FE5FE0FE7B114D39018",
       "balance": "6042580000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8888,
+      "rank": 8887,
       "address": "0:7DCAA82226A7260376E14A7C3D247DF0962CBF4739C417400DE6FCD87A38028C",
       "balance": "6040730000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8889,
+      "rank": 8888,
       "address": "0:7EB91C701B0A28089BD50AF7AAA82E644ECCAC751F216FA7C2E0C222217E7EDE",
       "balance": "6040590000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8890,
+      "rank": 8889,
       "address": "0:C02963125D0C9537D7FBCAA0448EE046FED5CDEE414322BA1668B61C6520EAD1",
       "balance": "6038350000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8891,
+      "rank": 8890,
       "address": "0:D9A84AA0F2614CAA990E9362318E146C9004AD8EA83C2347302C27CAD71AD56A",
       "balance": "6038080000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8892,
+      "rank": 8891,
       "address": "0:3A05BEBA2382731ECA33C98069C2E873C48CF5DA19E5CF20B69381FD163284CB",
       "balance": "6036430000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8893,
+      "rank": 8892,
       "address": "0:EFBE70A1901460EE4F6D020727E1FA29197576A6A262767D7BC230F7DF29A913",
       "balance": "6035980000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8894,
+      "rank": 8893,
       "address": "0:A42E8A95CE4508DD6EC9A1456214D145240A6F0E5BC245ECFC266D6EE798CE18",
       "balance": "6033600000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8895,
+      "rank": 8894,
       "address": "0:0877E6E4FE544064C827ADAED7B234820E44488D8526339AD3711A4E6E83B81A",
       "balance": "6032080000000",
       "balance_change_24h": "0"
     },
     {
-      "rank": 8896,
+      "rank": 8895,
       "address": "0:35977F72BF74B5523397B32A0FC3AF4BF3B940F8C86A933D368ED3C5E108177E",
       "balance": "6030580000000",
       "balance_change_24h": "0"
+    },
+    {
+      "rank": 8896,
+      "address": "0:61E7106407E4BC15B25CF513A35F07334DA3EAD054F5AE7166572F451E8FE225",
+      "balance": "6029680000000",
+      "balance_change_24h": "-57300000000"
     },
     {
       "rank": 8897,
